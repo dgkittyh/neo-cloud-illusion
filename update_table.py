@@ -227,7 +227,7 @@ __TABLE_ROWS_PLACEHOLDER__        </tbody>
     <strong>⚠️ Legal Disclaimer & Data Source Notice:</strong><br>
     All financial metrics, equity structures, and real-time comparative models displayed on this platform are processed using an automated hybrid tracking pipeline. Real-time asset market pricing is continuously aggregated from the <strong>Yahoo Finance API</strong>, while total integrated corporate share structures and capitalization data are parsed from <strong>Toss Investment (Toss Securities Co., Ltd.)</strong> asset analytics platforms to ensure precise institutional-grade border adjustments.<br><br>
     This tracking infrastructure utilizes <strong>__BASE_DATE_PLACEHOLDER__ as the immutable baseline date</strong> to quantify and compound downstream capital dilution vector updates. Calculated statistics are formulated strictly for computational insight, historical benchmarking, and macro-comparative review; no portion of these automated data feeds translates to formal investment advice, portfolio mandate generation, or equity underwriting valuation. Final transactional discretion belongs exclusively to the operator.<br><br>
-    <strong>📧 Contact & Feedback:</strong> For data inquiries, tracking latency issues, or technical feedback, please contact the maintainer at <a href="mailto:dgkittyg@gmail.com" style="color: #1da1f2; text-decoration: none;">dgkittyg@gmail.com</a>.
+    <strong>📧 Contact & Feedback:</strong> For data inquiries, tracking latency issues, or technical feedback, please contact the maintainer at <a href="mailto:dgkittyx@gmail.com" style="color: #1da1f2; text-decoration: none;">dgkittyg@gmail.com</a>.
 </div>
 
 <script>
